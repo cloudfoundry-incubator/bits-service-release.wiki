@@ -6,3 +6,8 @@
   - **Admin Buildpacks when the buildpack is not specified [It] runs the app only if the buildpack is detected** (apps/admin_buildpack_lifecycle_test.go:348)
 
     count: 1
+
+  - **Application Lifecycle pushing multiple instances [It] is able to start all instances** (apps/lifecycle_test.go:147)
+
+    count: 1
+    
