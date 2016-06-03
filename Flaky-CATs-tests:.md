@@ -1,3 +1,8 @@
+Current setup:
+```
+default_timeout: 75
+```
+
 * ## apps
   - **emits crash events and reports as 'crashed' after enough crashes** (apps/crashing_test.go:49)
 
