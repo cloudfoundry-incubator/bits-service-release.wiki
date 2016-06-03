@@ -10,6 +10,12 @@
   - **Application Lifecycle pushing multiple instances [It] is able to start all instances** (apps/lifecycle_test.go:147)
 
     count: 2
+
+  - ** An application that's already been pushed [It] can be restarted and still come up** 
+(apps/one_push_many_restarts_test.go:86)
+
+    count: 1
+
     
 
 * ## routing
