@@ -9,7 +9,7 @@
 
   - **Application Lifecycle pushing multiple instances [It] is able to start all instances** (apps/lifecycle_test.go:147)
 
-    count: 1
+    count: 2
     
 
 * ## routing
