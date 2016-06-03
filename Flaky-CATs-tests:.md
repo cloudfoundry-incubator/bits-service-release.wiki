@@ -14,7 +14,7 @@
   - ** An application that's already been pushed [It] can be restarted and still come up** 
 (apps/one_push_many_restarts_test.go:86)
 
-    count: 1
+      count: 1
 
     
 
