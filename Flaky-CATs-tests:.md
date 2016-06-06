@@ -31,3 +31,9 @@ default_timeout: 75
 (routing/multiple_app_ports_test.go:68)
     
       count: 2
+
+* ## detect
+  - **Buildpacks python [It] makes the app reachable via its bound route**
+(detect/buildpacks_test.go:88)    
+
+      count: 1
