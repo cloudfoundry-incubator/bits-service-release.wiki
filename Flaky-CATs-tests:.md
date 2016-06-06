@@ -30,4 +30,4 @@ default_timeout: 75
   - **Multiple App Ports when app has multiple ports mapped [It] should listen on multiple ports** 
 (routing/multiple_app_ports_test.go:68)
     
-      count: 1
+      count: 2
