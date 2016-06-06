@@ -21,7 +21,10 @@ default_timeout: 75
 
       count: 2
 
-    
+  - **Changing an app's start command by using a Procfile [BeforeEach] detects the use of the start command in the 'web' process type** 
+(apps/changing_start_command_test.go:104)
+
+      count: 1
 
 * ## routing
   - **Multiple App Ports when app has multiple ports mapped [It] should listen on multiple ports** 
