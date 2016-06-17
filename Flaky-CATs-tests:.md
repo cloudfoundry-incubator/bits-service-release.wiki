@@ -4,6 +4,10 @@ default_timeout: 75
 ```
 
 * ## apps
+  - **Application Lifecycle pushing Context path [BeforeEach] makes another app available via same host and domain, but different path** (apps/lifecycle_test.go:130)
+
+    count: 1
+
   - **emits crash events and reports as 'crashed' after enough crashes** (apps/crashing_test.go:49)
 
     count: 1
